@@ -1,0 +1,22 @@
+===== SYSTEM INFORMATION REPORT =====
+Name: Sonu Kumar
+Roll Number: 2601410084
+Date: Sun Dec  6 19:45:40 UTC 2026
+
+===== CPU INFORMATION =====
+CPU(s):                                  2
+Model name:                              AMD EPYC 7763 64-Core Processor
+Core(s) per socket:                      1
+
+===== MEMORY INFORMATION =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       1.9Gi       209Mi        66Mi       6.0Gi       5.8Gi
+Swap:             0B          0B          0B
+
+===== TOP 3 CPU PROCESSES =====
+    PID COMMAND         %CPU
+   2081 MainThread       1.7
+   2058 MainThread       0.3
+   2101 MainThread       0.1
+
+Report generated successfully.
